@@ -201,7 +201,7 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between}
 .note{font-size:13px;color:var(--sub);margin-top:10px}
 .shots{display:flex;gap:16px;overflow-x:auto;padding:8px 4px 20px;scroll-snap-type:x mandatory;justify-content:flex-start}
 .shots img{width:min(62vw,260px);height:auto;border-radius:22px;box-shadow:0 8px 24px rgba(120,100,60,.18);scroll-snap-align:center;flex:none}
-@media(min-width:860px){.shots{justify-content:center;overflow:visible}}
+@media(min-width:860px){.shots{justify-content:center;overflow:visible}.shots img{width:calc((100% - 48px)/4)}}
 section{padding:36px 0}
 h2{color:var(--green);font-size:clamp(22px,5vw,30px);margin:0 0 18px;line-height:1.4}
 h3{color:var(--green);font-size:18px;margin:0 0 6px}
@@ -241,8 +241,9 @@ footer a{margin:0 10px}
 
   <div class="wrap">
     <div class="shots" aria-label="アプリの画面">
+      <img src="04-plans.jpg" width="603" height="1311" alt="旅のしおりの一覧画面。これからの旅が、出発までの日数と一緒に並んでいる" loading="eager">
+      <img src="05-shiori.jpg" width="603" height="1311" alt="旅のしおりのスケジュール画面。移動・観光・食事の予定が時間順に並んでいる" loading="lazy">
       <img src="01-map.jpg" width="603" height="1311" alt="行った都道府県が旅の写真で色づいた日本地図の画面。都道府県27/47、41回の旅などの記録が表示されている" loading="eager">
-      <img src="02-trips.jpg" width="603" height="1311" alt="旅の一覧画面。長崎・広島などの旅が写真付きで年ごとに並び、年や地域で絞り込める" loading="lazy">
       <img src="03-share.jpg" width="603" height="1311" alt="写真の詳細画面。ふたりが写真にコメントを書き合っている" loading="lazy">
     </div>
   </div>
@@ -350,6 +351,7 @@ footer a{margin:0 10px}
     <a href="privacy.html">プライバシーポリシー</a>
     <a href="https://apps.apple.com/jp/app/id6837313191">App Store</a>
     <p>姉妹アプリ：<a href="https://futaritabiapp.github.io/myfamily/">まいふぁみりー</a>（家族だけで写真を共有できる家族アルバムアプリ）</p>
+    <p>© 2026 ふたたび</p>
   </div>
 </footer>
 
